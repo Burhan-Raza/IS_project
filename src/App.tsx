@@ -12,6 +12,9 @@ import VigenereCipher from './pages/VigenereCipher';
 import RailFence from './pages/RailFence';
 import RowTransposition from './pages/RowTransposition';
 import DesCipher from './pages/DesCipher';
+import AesCipher from './pages/AesCipher';
+import RsaCipher from './pages/RsaCipher';
+import DiffieHellman from './pages/DiffieHellman';
 
 const theme = createTheme();
 
@@ -32,6 +35,9 @@ function App() {
           <Route path="/railfence" element={<RailFence />} />
           <Route path="/rowtransposition" element={<RowTransposition />} />
           <Route path="/des" element={<DesCipher />} />
+          <Route path="/aes" element={<AesCipher />} />
+          <Route path="/rsa" element={<RsaCipher />} />
+          <Route path="/diffie-hellman" element={<DiffieHellman />} />
         </Routes>
       </BrowserRouter>
     </ThemeProvider>

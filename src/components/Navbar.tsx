@@ -19,6 +19,9 @@ const Navbar: React.FC = () => {
           <Link to="/railfence" style={{ textDecoration: 'none' }}><Button color="inherit">Rail Fence</Button></Link>
           <Link to="/rowtransposition" style={{ textDecoration: 'none' }}><Button color="inherit">Row Transposition</Button></Link>
           <Link to="/des" style={{ textDecoration: 'none' }}><Button color="inherit">DES Protocol</Button></Link>
+          <Link to="/aes" style={{ textDecoration: 'none' }}><Button color="inherit">AES Protocol</Button></Link>
+          <Link to="/rsa" style={{ textDecoration: 'none' }}><Button color="inherit">RSA Protocol</Button></Link>
+          <Link to="/diffie-hellman" style={{ textDecoration: 'none' }}><Button color="inherit">Diffie-Hellman</Button></Link>
         </Box>
       </Toolbar>
     </AppBar>
